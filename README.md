@@ -63,7 +63,7 @@ Compare X number of squads of a specific team or simply for the opposing team wi
 {
   "plugin": "Claim",
   "enabled": true,
-  "commandPrefix": "claim",
+  "commandPrefix": ["claim", "claims", "cl", "vc"],
   "onlySquadLeader": false,
   "adminCooldownSeconds": 3,
   "playerCooldownSeconds": 5
